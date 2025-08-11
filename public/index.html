@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Text Whiteboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="loginScreen">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+      <p id="error" class="error"></p>
+    </div>
+
+    <div id="textBoard" style="display: none">
+      <h2>Shared Text Board</h2>
+      <textarea
+        id="sharedText"
+        rows="20"
+        cols="80"
+        placeholder="Start typing..."
+      ></textarea>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
